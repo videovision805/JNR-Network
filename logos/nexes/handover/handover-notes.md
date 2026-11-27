@@ -7,7 +7,7 @@ old "NetNex" wordmark), only the wordmark artwork was rebuilt for the new name.
 ## What changed
 - Wordmark rebuilt as **"Nexes"** (Poppins SemiBold, same construction as before — real vector
   letterforms, not live text).
-- Tagline unchanged: "Cloud software for ISPs".
+- Tagline unchanged: "Cloud software for growing businesses".
 - Colours, symbol geometry, clear space and minimum sizes: unchanged from the approved NetNex handover.
 - Every file renamed with a `nexes-` prefix instead of `netnex-`.
 
